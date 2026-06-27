@@ -1,16 +1,71 @@
-# React + Vite
+# StoryVibe 📖✨
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An AI-powered immersive reading web app that transforms your PDF novels into cinematic experiences.
 
-Currently, two official plugins are available:
+![StoryVibe](https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=1200&q=80)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## What it does
 
-## React Compiler
+Upload any PDF novel and StoryVibe brings it to life:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **AI Atmospheric Backgrounds** — Groq reads each chapter and generates matching scene keywords, then pulls a stunning Unsplash photo that fits the mood
+- **Mood-Matched Music** — automatically plays music that matches the emotional tone of each chapter
+- **Listen Mode** — built-in text-to-speech so you can listen to your book hands-free
+- **Smart Library** — your books are saved locally with cover art, reading progress, and last-read timestamps
+- **Chapter Navigation** — auto-detects chapters and lets you jump between them instantly
 
-## Expanding the ESLint configuration
+## Live Demo
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+[story-vibe-opal.vercel.app](https://story-vibe-opal.vercel.app)
+
+## Built With
+
+- **React + Vite** — frontend framework
+- **Groq API** (llama-3.3-70b-versatile) — scene and mood extraction from chapter text
+- **Unsplash API** — atmospheric background photos
+- **PDF.js** — PDF parsing and text extraction
+- **Web Speech API** — browser-native text-to-speech
+- **IndexedDB** — local storage for books, covers, and reading progress
+
+## Getting Started
+
+1. Clone the repo
+```bash
+   git clone https://github.com/Honeyb007/StoryVibe.git
+   cd StoryVibe
+```
+
+2. Install dependencies
+```bash
+   npm install
+```
+
+3. Create a `.env` file (use `.env.example` as reference)
+4. Run locally
+```bash
+   npm run dev
+```
+
+## Features
+
+| Feature | Status |
+|---|---|
+| PDF upload and parsing | ✅ |
+| Chapter auto-detection | ✅ |
+| AI scene extraction | ✅ |
+| Atmospheric backgrounds | ✅ |
+| Mood-matched music | ✅ |
+| Text-to-speech | ✅ |
+| Reading progress | ✅ |
+| Book library with covers | ✅ |
+| Mobile responsive | ✅ |
+| Epub support | 🔜 |
+
+## API Keys
+
+- **Groq** — free at [console.groq.com](https://console.groq.com)
+- **Unsplash** — free at [unsplash.com/developers](https://unsplash.com/developers)
+
+## Author
+
+Built by [Kudirat Ovayami](https://github.com/Honeyb007)
