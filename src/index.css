@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Crimson+Pro:wght@300;400;600&family=Inter:wght@300;400;500&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --void: #0A0A0F;
+  --surface: #1A1A2E;
+  --parchment: #F5F0E8;
+  --gold: #C9A96E;
+  --mahogany: #6B4F3A;
+  --parchment-dim: rgba(245, 240, 232, 0.75);
+}
+
+body {
+  background-color: var(--void);
+  color: var(--parchment);
+  font-family: 'Crimson Pro', serif;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+html {
+  height: -webkit-fill-available;
+}
+
+body {
+  min-height: 100vh;
+  min-height: -webkit-fill-available;
+}
